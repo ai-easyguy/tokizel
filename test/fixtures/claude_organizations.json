@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "uuid": "00000000-0000-0000-0000-000000000001",
+    "name": "<masked>",
+    "capabilities": ["chat", "claude_max"],
+    "rate_limit_tier": "default_claude_max_5x",
+    "billing_type": "stripe_subscription",
+    "raven_type": null
+  },
+  {
+    "id": 2,
+    "uuid": "00000000-0000-0000-0000-000000000002",
+    "name": "<masked>",
+    "capabilities": ["api", "api_individual", "customer_terms:standard"],
+    "rate_limit_tier": "auto_trust_tier_c",
+    "billing_type": "prepaid",
+    "raven_type": null
+  }
+]

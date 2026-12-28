@@ -1,0 +1,27 @@
+# Builds the iPhone app on a GitHub Mac, unsigned, to check that it compiles.
+# Runs only when started by hand (Actions tab -> iOS build -> Run workflow).
+name: iOS build
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.50.3"
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build ios --release --no-codesign
+      - name: Pack unsigned app
+        run: |
+          mkdir Payload
+          cp -R build/ios/iphoneos/Runner.app Payload/
+          zip -qr tokizel-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tokizel-ios-unsigned
+          path: tokizel-unsigned.ipa

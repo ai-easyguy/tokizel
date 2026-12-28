@@ -1,0 +1,8 @@
+{
+  "accessToken": "<masked>",
+  "sessionToken": "<masked>",
+  "expires": "2027-03-11T14:40:00.000Z",
+  "authProvider": "<masked>",
+  "user": { "id": "<masked>", "email": "<masked>" },
+  "account": { "id": "<masked>", "planType": "plus", "structure": "personal" }
+}

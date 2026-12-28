@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "minAppVersion": "1.0.0",
+  "notice": null,
+  "providers": {
+    "claude": {
+      "enabled": true,
+      "notice": null,
+      "urls": {
+        "orgs": "https://claude.ai/api/organizations",
+        "usage": "https://claude.ai/api/organizations/{orgId}/usage"
+      },
+      "planPath": "rate_limit_tier",
+      "windows": [
+        {
+          "key": "five_hour",
+          "path": "five_hour",
+          "pct": "utilization_precise",
+          "pctFallback": "utilization",
+          "reset": "resets_at",
+          "lengthMin": 300
+        },
+        {
+          "key": "weekly",
+          "path": "seven_day",
+          "pct": "utilization_precise",
+          "pctFallback": "utilization",
+          "reset": "resets_at",
+          "lengthMin": 10080
+        }
+      ],
+      "modelWindows": {
+        "path": "limits",
+        "kindField": "kind",
+        "kindValue": "weekly_scoped",
+        "pct": "percent_precise",
+        "pctFallback": "percent",
+        "reset": "resets_at",
+        "name": "scope.model.display_name",
+        "sharesPath": "weekly_scoped_shares",
+        "shareIndexField": "limit_index",
+        "allowanceField": "allowance_percent_of_weekly",
+        "lengthMin": 10080
+      }
+    },
+    "chatgpt": {
+      "enabled": true,
+      "notice": null,
+      "urls": {
+        "session": "https://chatgpt.com/api/auth/session",
+        "usage": "https://chatgpt.com/backend-api/wham/usage"
+      },
+      "planPath": "plan_type",
+      "windows": [
+        {
+          "key": "five_hour",
+          "path": "rate_limit.primary_window",
+          "pct": "used_percent",
+          "reset": "reset_at",
+          "resetAfter": "reset_after_seconds",
+          "lengthSeconds": "limit_window_seconds",
+          "lengthMin": 300
+        },
+        {
+          "key": "weekly",
+          "path": "rate_limit.secondary_window",
+          "pct": "used_percent",
+          "reset": "reset_at",
+          "resetAfter": "reset_after_seconds",
+          "lengthSeconds": "limit_window_seconds",
+          "lengthMin": 10080
+        }
+      ]
+    },
+    "gemini": {
+      "enabled": true,
+      "notice": null,
+      "urls": {
+        "usagePage": "https://gemini.google.com/usage"
+      },
+      "windows": []
+    },
+    "grok": {
+      "enabled": true,
+      "notice": null,
+      "urls": {
+        "rateLimits": "https://grok.com/rest/rate-limits"
+      },
+      "windows": [],
+      "extra": {
+        "models": [
+          {
+            "model": "grok-4-auto",
+            "kind": "DEFAULT"
+          }
+        ]
+      }
+    }
+  }
+}

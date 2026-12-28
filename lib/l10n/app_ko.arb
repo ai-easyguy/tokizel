@@ -1,0 +1,461 @@
+{
+  "@@locale": "ko",
+  "tagline": "Claude · ChatGPT · Gemini · Grok 사용량을 한눈에",
+  "promiseLocal": "로그인 정보는 이 폰에만 저장돼요",
+  "promiseNoServer": "개발자 서버가 없고, 대화 내용은 읽지 않아요",
+  "promiseFree": "광고 없이 무료예요",
+  "disclaimerCheck": "이 앱은 Anthropic·OpenAI·Google·xAI의 공식 앱이 아니며, 서비스 측 변경으로 작동이 멈출 수 있음을 이해합니다.",
+  "start": "시작하기",
+  "connectTitle": "{service} 연결하기",
+  "@connectTitle": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "connectBody": "평소처럼 로그인만 하면 5시간·주간 사용량을 보여드려요.",
+  "connectBodyGrok": "평소처럼 로그인만 하면 남은 질문 수를 보여드려요.",
+  "connectButton": "로그인",
+  "loginTitle": "{service} 로그인",
+  "@loginTitle": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "loginCheck": "로그인 확인",
+  "loginDiag": "진단 정보",
+  "loginDiagHint": "로그인이 막히면 아래 내용을 복사해서 보내 주세요. 접속한 주소와 단계만 적혀 있고, 아이디·비밀번호 같은 계정 정보는 들어 있지 않아요.",
+  "loginDiagCopy": "복사",
+  "loginDiagCopied": "복사했어요",
+  "loginChecking": "로그인 확인 중…",
+  "loginFailed": "로그인을 확인하지 못했어요. 다시 시도해 주세요.",
+  "loginNotFinished": "아직 로그인 중이에요. 로그인을 끝까지 마친 뒤 눌러 주세요.",
+  "loginDone": "연결됐어요",
+  "bannerClaude": "Google로 가입했어도 같은 Gmail 주소를 이메일 칸에 넣고 '이메일로 계속' → 메일로 받은 코드로 로그인할 수 있어요.",
+  "bannerChatgpt": "Google 로그인이 막히면 같은 Gmail 주소를 이메일 칸에 넣고 이메일 코드로 로그인하세요.",
+  "loggedOutTitle": "로그인이 풀렸어요",
+  "loggedOutBody": "{service}에 다시 로그인하면 사용량을 계속 보여드려요.",
+  "@loggedOutBody": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "relogin": "다시 로그인",
+  "planBadge": "{plan} 구독 중",
+  "@planBadge": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "fiveHourLimit": "5시간 한도",
+  "weeklyLimit": "주간 한도",
+  "otherLimit": "기타 한도",
+  "modelLimitShare": "{model} · 주간 한도의 최대 {pct}%",
+  "@modelLimitShare": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "modelLimit": "{model} · 주간 한도",
+  "@modelLimit": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "levelOk": "여유",
+  "levelMid": "보통",
+  "levelWarn": "주의",
+  "levelDanger": "소진",
+  "resetAt": "{time} 초기화",
+  "@resetAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "projected": "예상 {pct}%",
+  "@projected": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "paceSlow": "적정 속도보다 느려요 — 여유 있음",
+  "paceOnTrack": "적정 속도예요",
+  "paceFast": "적정 속도보다 빨라요",
+  "paceRunOut": "적정 속도보다 빨라요 — {time}쯤 소진 예상",
+  "@paceRunOut": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "exhausted": "소진됨 · {time}에 다시 쓸 수 있어요",
+  "@exhausted": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "exhaustedNoTime": "소진됨",
+  "lastRefreshed": "마지막 새로고침 {time}",
+  "@lastRefreshed": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "staleNote": "업데이트 안 됨",
+  "cannotLoad": "지금은 불러올 수 없어요",
+  "justUpdated": "방금 새로고침했어요. 10초 뒤에 다시 시도해 주세요.",
+  "serviceDisabled": "이 서비스는 잠시 사용할 수 없어요",
+  "noDataYet": "아직 사용량을 불러오지 못했어요. 아래로 당겨 새로고침해 보세요.",
+  "refresh": "새로고침",
+  "settings": "설정",
+  "updateRequired": "새 버전이 있어요. 스토어에서 업데이트해 주세요.",
+  "settingsTheme": "테마",
+  "themeSystem": "시스템",
+  "themeLight": "라이트",
+  "themeDark": "다크",
+  "settingsNotifications": "알림",
+  "notifyThreshold": "사용량 알림",
+  "notifyThresholdDesc": "한도를 {pct}% 이상 쓰면 알려드려요",
+  "@notifyThresholdDesc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "notifyReset": "초기화 알림",
+  "notifyResetDesc": "절반 넘게 쓴 한도가 초기화되면 알려드려요",
+  "notifyLogoutNote": "로그인이 풀리면 항상 알려드려요",
+  "statusNotif": "알림창에 사용량 표시",
+  "statusNotifDesc": "알림창을 내리면 연결된 서비스의 사용량이 항상 보여요. 끄면 사라져요.",
+  "widgetGuide": "위젯 설정 방법",
+  "connectedServices": "계정 · 로그아웃",
+  "statusConnected": "연결됨",
+  "statusNotConnected": "연결 안 됨",
+  "statusLoggedOut": "로그인 풀림",
+  "disconnect": "로그아웃",
+  "connect": "연결",
+  "disconnectConfirmTitle": "{service}에서 로그아웃할까요?",
+  "@disconnectConfirmTitle": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "disconnectConfirmBody": "이 폰에 저장된 로그인 정보와 사용 기록이 삭제돼요.",
+  "cancel": "취소",
+  "info": "정보",
+  "privacyPolicy": "개인정보처리방침",
+  "disclaimerTitle": "비공식 앱 고지",
+  "version": "버전",
+  "madeBy": "만든 사람 · {channel}",
+  "@madeBy": {
+    "placeholders": {
+      "channel": {
+        "type": "String"
+      }
+    }
+  },
+  "watchOnYoutube": "유튜브에서 보기",
+  "disclaimerBody": "이 앱은 Anthropic(Claude), OpenAI(ChatGPT), Google(Gemini), xAI(Grok)가 만들거나 보증한 앱이 아닙니다.\n\n사용량은 각 서비스 웹사이트가 내부적으로 쓰는 정보를 읽어 보여주며, 서비스 측 변경으로 언제든 표시가 멈추거나 달라질 수 있습니다.\n\n표시되는 수치는 참고용이며, 정확한 한도는 각 서비스에서 확인해 주세요.",
+  "privacyBody": "수집하는 정보: 없음. 이 앱은 개발자 서버가 없고, 어떤 정보도 개발자나 제3자에게 보내지 않습니다.\n\n로그인: 로그인은 앱 안에 띄운 각 서비스(claude.ai·chatgpt.com·gemini.google.com·grok.com)의 공식 로그인 화면에서 이루어집니다. 앱은 아이디나 비밀번호를 읽거나 저장하지 않습니다.\n\n기기에 저장하는 정보: 로그인 세션(쿠키)은 Android Keystore로 암호화해 이 폰에만 저장하고, 백업에서 제외합니다. Gemini·Grok 로그인 상태는 앱 안 웹 화면의 앱 전용 저장소에만 남습니다. 사용률 기록은 35일 동안 이 폰에 보관한 뒤 자동으로 지웁니다.\n\n통신하는 곳: claude.ai, chatgpt.com, gemini.google.com, grok.com(로그인한 서비스만, 사용량·요금제 조회만, 대화 내용은 읽지 않음), 그리고 서비스 주소 변경에 대비한 설정 파일(사용자 정보 없음)뿐입니다.\n\n광고·분석·크래시 리포트 도구를 쓰지 않습니다.\n\n삭제: 설정 > 계정 · 로그아웃에서 로그아웃하거나 앱을 지우면 저장된 정보가 모두 삭제됩니다.",
+  "guideStep1Title": "위젯 추가",
+  "guideStep1Body": "홈 화면 빈 곳을 길게 누르고 '위젯'에서 이 앱의 Claude 또는 ChatGPT 위젯을 추가하세요.",
+  "guideStep2Title": "스택 만들기",
+  "guideStep2Body": "추가한 위젯을 길게 누르고 '스택 만들기'(또는 '스택 편집')를 누르세요.",
+  "guideStep3Title": "다른 서비스 추가",
+  "guideStep3Body": "+ 를 눌러 다른 서비스 위젯을 넣으면, 한 자리에서 넘겨 가며 볼 수 있어요.",
+  "guideNote": "삼성 One UI 6 이상 기준이에요. 다른 폰에서는 위젯을 나란히 두세요.",
+  "notifChannelName": "사용량 알림",
+  "notifChannelDesc": "한도 도달, 한도 초기화, 로그인 풀림",
+  "notifThresholdTitle": "{service} {limit} {pct}% 사용",
+  "@notifThresholdTitle": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "notifThresholdBody": "{time} 초기화",
+  "@notifThresholdBody": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notifResetTitle": "{service} {limit}가 초기화됐어요",
+  "@notifResetTitle": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "notifLogoutTitle": "{service} 로그인이 풀렸어요",
+  "@notifLogoutTitle": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "notifLogoutBody": "다시 로그인해 주세요",
+  "widgetNotConnected": "앱에서 {service}를 연결하세요",
+  "@widgetNotConnected": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "widgetFiveHour": "5시간",
+  "widgetWeekly": "주간",
+  "widgetRunOut": "{time}쯤 한도 예상",
+  "@widgetRunOut": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "tabNow": "현재",
+  "tabPatterns": "패턴",
+  "tabHistory": "기록",
+  "durMinutes": "{m}분",
+  "@durMinutes": {
+    "placeholders": {
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "durHours": "{h}시간",
+  "@durHours": {
+    "placeholders": {
+      "h": {
+        "type": "String"
+      }
+    }
+  },
+  "durHoursMinutes": "{h}시간 {m}분",
+  "@durHoursMinutes": {
+    "placeholders": {
+      "h": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "durDays": "{d}일",
+  "@durDays": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "durDaysHours": "{d}일 {h}시간",
+  "@durDaysHours": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      },
+      "h": {
+        "type": "String"
+      }
+    }
+  },
+  "patternsNeedMore": "기록이 더 쌓이면 보여드려요",
+  "patternsNeedMoreBody": "3일 이상 쓰면 요일·시간대 패턴이 보여요. 지금 {days}일째예요.",
+  "@patternsNeedMoreBody": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "patternsNoUse": "기록은 있지만 아직 사용량이 늘어난 적이 없어요.",
+  "patternsSummary": "한눈에 보기",
+  "patternsPeak": "가장 많이 쓰는 시간대",
+  "patternsPeakValue": "{from}시–{to}시 · 전체의 {pct}%",
+  "@patternsPeakValue": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "patternsWeekend": "주말과 평일",
+  "patternsWeekendMore": "주말에 하루 {x}배 더 써요",
+  "@patternsWeekendMore": {
+    "placeholders": {
+      "x": {
+        "type": "String"
+      }
+    }
+  },
+  "patternsWeekdayMore": "평일에 하루 {x}배 더 써요",
+  "@patternsWeekdayMore": {
+    "placeholders": {
+      "x": {
+        "type": "String"
+      }
+    }
+  },
+  "patternsWeekendSame": "주말과 평일이 비슷해요",
+  "patternsWeekendOnly": "주말에만 썼어요",
+  "patternsWeekdayOnly": "평일에만 썼어요",
+  "patternsBusiestDay": "가장 많이 쓰는 요일",
+  "patternsBusiestDayValue": "{day} · 하루 평균 {v}%",
+  "@patternsBusiestDayValue": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "patternsHeatmap": "요일 · 시간대",
+  "patternsHeatmapHint": "진할수록 많이 쓴 시간이에요. 칸을 누르면 값이 보여요.",
+  "patternsCell": "{day} {hour}시 · {v}%",
+  "@patternsCell": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "hour": {
+        "type": "String"
+      },
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "patternsDaily": "요일별 하루 평균",
+  "patternsBasis": "{limit}가 늘어난 만큼으로 계산해요 · 최근 {days}일 기록",
+  "@patternsBasis": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "range24h": "24시간",
+  "range7d": "7일",
+  "range30d": "30일",
+  "historyTrend": "사용량 추이",
+  "historyNoData": "이 기간에는 기록이 없어요",
+  "historyAccuracy": "예측이 얼마나 맞았나",
+  "historyAccuracyLead5h": "5시간 한도 · 초기화 2시간 전 예측",
+  "historyAccuracyLeadWeek": "주간 한도 · 초기화 1일 전 예측",
+  "historyAccuracyMean": "평균 오차 {v}% · 끝난 주기 {n}개",
+  "@historyAccuracyMean": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      },
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "historyAccuracyRow": "예측 {p}% → 실제 {a}%",
+  "@historyAccuracyRow": {
+    "placeholders": {
+      "p": {
+        "type": "String"
+      },
+      "a": {
+        "type": "String"
+      }
+    }
+  },
+  "historyAccuracyNone": "비교할 기록이 아직 없어요. 주기가 한 번 끝나면 보여드려요.",
+  "historyCycles": "주간 기록",
+  "historyCyclesNone": "주간 한도 기록이 아직 없어요",
+  "historyCyclePeak": "최고 {pct}%",
+  "@historyCyclePeak": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "historyCycleBlocked": "한도에 막힌 시간 {dur}",
+  "@historyCycleBlocked": {
+    "placeholders": {
+      "dur": {
+        "type": "String"
+      }
+    }
+  },
+  "historyCycleNotBlocked": "막힌 적 없음",
+  "historyOngoing": "진행 중",
+  "historyLocalNote": "모든 기록은 이 폰에만 있어요. 35일이 지나면 자동으로 지워져요.",
+  "rollingLimit": "{hours}시간 한도",
+  "@rollingLimit": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "bannerGemini": "Google 계정으로 로그인하세요. 로그인 정보는 앱 저장소에 따로 보관하지 않아요.",
+  "bannerGrok": "평소 쓰던 방법으로 로그인하세요. 로그인 정보는 앱 저장소에 따로 보관하지 않아요.",
+  "demoTry": "로그인 없이 둘러보기",
+  "demoBanner": "체험 모드 · 예시 숫자예요",
+  "demoExit": "끄기",
+  "demoMode": "체험 모드",
+  "demoModeDesc": "로그인 없이 예시 숫자로 모든 화면을 봐요",
+  "demoAccountsNote": "체험 모드를 끄면 계정을 연결하거나 로그아웃할 수 있어요",
+  "moreSection": "체험 · 추가 서비스",
+  "experimentalTitle": "Gemini · Grok 보기",
+  "experimentalDesc": "앱을 열었을 때만 새로고침돼요. 위젯은 없어요."
+}

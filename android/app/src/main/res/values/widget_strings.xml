@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tokizel</string>
+    <string name="widget_label_claude">Claude usage</string>
+    <string name="widget_label_chatgpt">ChatGPT usage</string>
+    <string name="widget_desc_claude">Claude 5-hour and weekly usage</string>
+    <string name="widget_desc_chatgpt">ChatGPT 5-hour and weekly usage</string>
+    <string name="widget_open_app">Open the app to connect</string>
+    <string name="widget_refresh">Refresh</string>
+    <string name="status_channel_name">Usage display</string>
+    <string name="status_channel_desc">Keeps your usage visible in the notification shade</string>
+</resources>

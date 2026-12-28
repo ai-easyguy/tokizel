@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">토키젤</string>
+    <string name="widget_label_claude">Claude 사용량</string>
+    <string name="widget_label_chatgpt">ChatGPT 사용량</string>
+    <string name="widget_desc_claude">Claude 5시간·주간 사용량</string>
+    <string name="widget_desc_chatgpt">ChatGPT 5시간·주간 사용량</string>
+    <string name="widget_open_app">앱을 열어 연결하세요</string>
+    <string name="widget_refresh">새로고침</string>
+    <string name="status_channel_name">사용량 표시</string>
+    <string name="status_channel_desc">알림창에 사용량을 계속 보여줘요</string>
+</resources>
